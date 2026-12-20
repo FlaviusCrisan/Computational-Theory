@@ -28,17 +28,25 @@ Problem 6: Complete SHA-256
 # Setup
 
 - Clone the repository and cd into it
+
+  
 git clone https://github.com/FlaviusCrisan/Computational-Theory.git
+
+
 cd computational-theory
 
 - Start your virtual environment
+
 uv venv
+
 python -m pip install -r requirements.txt
 
 
 # Notebook Setup
 
 - Start Jupyter Notebook by using the following command:
+
+- 
 "jupyter notebook problems.ipynb"
 
 - Run every cell from the top with Kernel --> Restart Kernel and Run All Cells
