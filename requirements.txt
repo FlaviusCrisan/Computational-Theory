@@ -1,0 +1,8 @@
+# uint32 and numerical arrays
+numpy
+# Jupyer lab to run the notebook
+jupyterlab
+# For Jupyter to allow it to run the code inside the notebook
+ipykernel
+# Jupyter notebook
+notebook
