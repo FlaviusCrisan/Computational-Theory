@@ -6,17 +6,17 @@ This uses Python and NumPy, with the project being written in a single Jupyter N
 
 # Contents
 
-Problem 1: Representing SHA-256 Data
+- Problem 1: Representing SHA-256 Data
 
-Problem 2: SHA-256 Bitwise Operations
+- Problem 2: SHA-256 Bitwise Operations
 
-Problem 3: Generating the SHA-256 Constants
+- Problem 3: Generating the SHA-256 Constants
 
-Problem 4: Padding and Parsing Messages
+- Problem 4: Padding and Parsing Messages
 
-Problem 5: The SHA-256 Compression Function
+- Problem 5: The SHA-256 Compression Function
 
-Problem 6: Complete SHA-256
+- Problem 6: Complete SHA-256
 
 
 # Requirements
@@ -30,26 +30,26 @@ Problem 6: Complete SHA-256
 - Clone the repository and cd into it
 
   
-git clone https://github.com/FlaviusCrisan/Computational-Theory.git
+- git clone https://github.com/FlaviusCrisan/Computational-Theory.git
 
 
-cd computational-theory
+- cd computational-theory
 
-- Start your virtual environment
+# Start your virtual environment
 
-uv venv
+- uv venv
 
-python -m pip install -r requirements.txt
+- python -m pip install -r requirements.txt
 
 
 # Notebook Setup
 
-- Start Jupyter Notebook by using the following command:
+ - Start Jupyter Notebook by using the following command:
 
-- 
-"jupyter notebook problems.ipynb"
+  
+- "jupyter notebook problems.ipynb"
 
-- Run every cell from the top with Kernel --> Restart Kernel and Run All Cells
+ - Run every cell from the top with Kernel --> Restart Kernel and Run All Cells
 
 # References
 
